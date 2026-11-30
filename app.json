@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Parser Code Challenge",
+    "slug": "parser-code-challenge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "parsercatalog",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.parser.codechallenge"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.parser.codechallenge"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

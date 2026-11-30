@@ -1,0 +1,272 @@
+[
+  {
+    "id": "1",
+    "name": "Tesco Whole Milk 2L",
+    "price": 1.45,
+    "category": "Dairy",
+    "description": "Fresh whole milk, great source of calcium and protein. Perfect for the whole family.",
+    "imageUrl": "https://picsum.photos/seed/milk/400/300",
+    "stock": 142
+  },
+  {
+    "id": "2",
+    "name": "Tesco Sourdough Bread 800g",
+    "price": 1.85,
+    "category": "Bakery",
+    "description": "Slow-fermented sourdough loaf with a crisp crust and chewy crumb. Baked fresh daily.",
+    "imageUrl": "https://picsum.photos/seed/bread/400/300",
+    "stock": 56
+  },
+  {
+    "id": "3",
+    "name": "Free Range Eggs 12 Pack",
+    "price": 3.25,
+    "category": "Dairy",
+    "description": "Hens raised on outdoor farms with space to roam. Rich, golden yolks.",
+    "imageUrl": "https://picsum.photos/seed/eggs/400/300",
+    "stock": 89
+  },
+  {
+    "id": "4",
+    "name": "Tesco Cheddar Cheese 400g",
+    "price": 2.75,
+    "category": "Dairy",
+    "description": "Mature cheddar with a sharp, tangy flavour. Ideal for sandwiches, cooking, or snacking.",
+    "imageUrl": "https://picsum.photos/seed/cheese/400/300",
+    "stock": 73
+  },
+  {
+    "id": "5",
+    "name": "British Chicken Breast Fillets 500g",
+    "price": 4.50,
+    "category": "Meat",
+    "description": "Lean, tender chicken breast fillets from British farms. Versatile and easy to cook.",
+    "imageUrl": "https://picsum.photos/seed/chicken/400/300",
+    "stock": 34
+  },
+  {
+    "id": "6",
+    "name": "Tesco Baked Beans 4 Pack",
+    "price": 1.20,
+    "category": "Tinned",
+    "description": "Classic baked beans in tomato sauce. High in fibre and a great source of plant protein.",
+    "imageUrl": "https://picsum.photos/seed/beans/400/300",
+    "stock": 210
+  },
+  {
+    "id": "7",
+    "name": "Tesco Basmati Rice 1kg",
+    "price": 1.65,
+    "category": "Grains",
+    "description": "Long-grain basmati rice with a fragrant aroma. Fluffy and light when cooked.",
+    "imageUrl": "https://picsum.photos/seed/rice/400/300",
+    "stock": 128
+  },
+  {
+    "id": "8",
+    "name": "Tesco Spaghetti 500g",
+    "price": 0.85,
+    "category": "Pasta",
+    "description": "Classic Italian-style spaghetti. Made from durum wheat semolina for a firm, satisfying bite.",
+    "imageUrl": "https://picsum.photos/seed/pasta/400/300",
+    "stock": 195
+  },
+  {
+    "id": "9",
+    "name": "Tesco Olive Oil 500ml",
+    "price": 4.20,
+    "category": "Cooking",
+    "description": "Cold-pressed extra virgin olive oil from sun-drenched Mediterranean groves.",
+    "imageUrl": "https://picsum.photos/seed/oliveoil/400/300",
+    "stock": 61
+  },
+  {
+    "id": "10",
+    "name": "Tesco Tomato Passata 500g",
+    "price": 0.95,
+    "category": "Tinned",
+    "description": "Smooth sieved tomatoes, perfect as a base for pasta sauces, soups, and stews.",
+    "imageUrl": "https://picsum.photos/seed/passata/400/300",
+    "stock": 147
+  },
+  {
+    "id": "11",
+    "name": "Tesco Greek Style Yogurt 500g",
+    "price": 1.90,
+    "category": "Dairy",
+    "description": "Thick, creamy yogurt with a tangy flavour. High in protein. Great with fruit or honey.",
+    "imageUrl": "https://picsum.photos/seed/yogurt/400/300",
+    "stock": 44
+  },
+  {
+    "id": "12",
+    "name": "Tesco Braeburn Apples 6 Pack",
+    "price": 1.50,
+    "category": "Fruit",
+    "description": "Crisp and juicy Braeburn apples with a sweet-sharp balance. Perfect for lunchboxes.",
+    "imageUrl": "https://picsum.photos/seed/apples/400/300",
+    "stock": 82
+  },
+  {
+    "id": "13",
+    "name": "Tesco Bananas 5 Pack",
+    "price": 0.68,
+    "category": "Fruit",
+    "description": "Ripe, sweet bananas. A quick and natural energy boost. Rich in potassium.",
+    "imageUrl": "https://picsum.photos/seed/bananas/400/300",
+    "stock": 115
+  },
+  {
+    "id": "14",
+    "name": "Tesco Baby Spinach 200g",
+    "price": 1.30,
+    "category": "Vegetables",
+    "description": "Tender baby spinach leaves, pre-washed and ready to eat. Packed with iron and vitamins.",
+    "imageUrl": "https://picsum.photos/seed/spinach/400/300",
+    "stock": 29
+  },
+  {
+    "id": "15",
+    "name": "Tesco Broccoli",
+    "price": 0.75,
+    "category": "Vegetables",
+    "description": "A whole head of firm, green broccoli. Great steamed, roasted, or stir-fried.",
+    "imageUrl": "https://picsum.photos/seed/broccoli/400/300",
+    "stock": 67
+  },
+  {
+    "id": "16",
+    "name": "Tesco Carrots 1kg",
+    "price": 0.60,
+    "category": "Vegetables",
+    "description": "Sweet and crunchy British carrots. Versatile in soups, stews, salads, or as a snack.",
+    "imageUrl": "https://picsum.photos/seed/carrots/400/300",
+    "stock": 98
+  },
+  {
+    "id": "17",
+    "name": "Tesco Red Onions 1kg",
+    "price": 0.90,
+    "category": "Vegetables",
+    "description": "Mild, sweet red onions. Perfect raw in salads or caramelised for a rich, deep flavour.",
+    "imageUrl": "https://picsum.photos/seed/onions/400/300",
+    "stock": 104
+  },
+  {
+    "id": "18",
+    "name": "Tesco Tomatoes on the Vine 400g",
+    "price": 1.10,
+    "category": "Vegetables",
+    "description": "Vine-ripened tomatoes with a full, sweet flavour. Great in salads, sauces, or on toast.",
+    "imageUrl": "https://picsum.photos/seed/tomatoes/400/300",
+    "stock": 55
+  },
+  {
+    "id": "19",
+    "name": "Tesco Unsalted Butter 250g",
+    "price": 1.75,
+    "category": "Dairy",
+    "description": "Creamy unsalted butter made from British milk. Perfect for baking and cooking.",
+    "imageUrl": "https://picsum.photos/seed/butter/400/300",
+    "stock": 88
+  },
+  {
+    "id": "20",
+    "name": "Tesco Orange Juice 1L",
+    "price": 1.40,
+    "category": "Drinks",
+    "description": "Smooth, chilled orange juice. No added sugar. A great source of vitamin C.",
+    "imageUrl": "https://picsum.photos/seed/orangejuice/400/300",
+    "stock": 76
+  },
+  {
+    "id": "21",
+    "name": "Tesco British Beef Mince 500g",
+    "price": 3.75,
+    "category": "Meat",
+    "description": "Lean British beef mince, great for bolognese, burgers, or cottage pie.",
+    "imageUrl": "https://picsum.photos/seed/beefmince/400/300",
+    "stock": 41
+  },
+  {
+    "id": "22",
+    "name": "Tesco Salmon Fillets 2 Pack",
+    "price": 5.00,
+    "category": "Fish",
+    "description": "Boneless salmon fillets, rich in omega-3. Ready to bake, pan-fry, or grill.",
+    "imageUrl": "https://picsum.photos/seed/salmon/400/300",
+    "stock": 23
+  },
+  {
+    "id": "23",
+    "name": "Tesco Cornflakes 500g",
+    "price": 1.10,
+    "category": "Cereals",
+    "description": "Light, crispy cornflakes. A quick and easy breakfast. Fortified with vitamins and minerals.",
+    "imageUrl": "https://picsum.photos/seed/cornflakes/400/300",
+    "stock": 136
+  },
+  {
+    "id": "24",
+    "name": "Tesco Porridge Oats 1kg",
+    "price": 1.25,
+    "category": "Cereals",
+    "description": "Wholegrain oats for a warming, filling breakfast. High in fibre and slow-release energy.",
+    "imageUrl": "https://picsum.photos/seed/oats/400/300",
+    "stock": 112
+  },
+  {
+    "id": "25",
+    "name": "Tesco Smooth Peanut Butter 340g",
+    "price": 2.00,
+    "category": "Spreads",
+    "description": "Creamy peanut butter with no palm oil. High in protein. Great on toast or in smoothies.",
+    "imageUrl": "https://picsum.photos/seed/peanutbutter/400/300",
+    "stock": 59
+  },
+  {
+    "id": "26",
+    "name": "Tesco Strawberry Jam 340g",
+    "price": 1.15,
+    "category": "Spreads",
+    "description": "Classic strawberry jam made with real fruit. Sweet and fruity. Perfect with scones.",
+    "imageUrl": "https://picsum.photos/seed/jam/400/300",
+    "stock": 74
+  },
+  {
+    "id": "27",
+    "name": "Tesco Tomato Ketchup 700g",
+    "price": 1.55,
+    "category": "Condiments",
+    "description": "Thick and tangy tomato ketchup. A household classic. Made with sun-ripened tomatoes.",
+    "imageUrl": "https://picsum.photos/seed/ketchup/400/300",
+    "stock": 162
+  },
+  {
+    "id": "28",
+    "name": "Tesco Chicken Stock 1L",
+    "price": 1.30,
+    "category": "Cooking",
+    "description": "Rich chicken stock, great as a base for soups, risottos, and sauces.",
+    "imageUrl": "https://picsum.photos/seed/chickenstock/400/300",
+    "stock": 88
+  },
+  {
+    "id": "29",
+    "name": "Tesco Mixed Nuts 200g",
+    "price": 2.50,
+    "category": "Snacks",
+    "description": "A crunchy blend of cashews, almonds, brazils, and hazelnuts. No added salt.",
+    "imageUrl": "https://picsum.photos/seed/mixednuts/400/300",
+    "stock": 47
+  },
+  {
+    "id": "30",
+    "name": "Tesco Dark Chocolate 100g",
+    "price": 1.20,
+    "category": "Snacks",
+    "description": "Smooth 70% cocoa dark chocolate. Rich, intense flavour. Responsibly sourced cocoa.",
+    "imageUrl": "https://picsum.photos/seed/chocolate/400/300",
+    "stock": 93
+  }
+]
