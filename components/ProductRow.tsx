@@ -1,14 +1,12 @@
-import { useRouter } from 'expo-router';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { Product } from '../types/product';
 
 type Props = {
   product: Product;
+  onPress: () => void;
 };
 
-export function ProductRow({ product }: Props) {
-  const router = useRouter();
-
+export function ProductRow({ product, onPress }: Props) {
   const formattedPrice = typeof product.price === 'number'
     ? '£' + product.price.toFixed(2)
     : '£' + parseFloat(product.price).toFixed(2);
@@ -22,7 +20,7 @@ export function ProductRow({ product }: Props) {
   return (
     <TouchableOpacity
       style={styles.container}
-      onPress={() => router.push(`/product/${product.id}`)}
+      onPress={onPress}
       activeOpacity={0.7}
     >
       <Image source={{ uri: product.imageUrl }} />

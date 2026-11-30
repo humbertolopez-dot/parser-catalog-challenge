@@ -1,9 +1,12 @@
-import { useLocalSearchParams } from 'expo-router';
+import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { RootStackParamList } from '../App';
 
-export default function ProductDetailScreen() {
-  const { id } = useLocalSearchParams<{ id: string }>();
-  const products = require('../../data/products.json');
+type Props = NativeStackScreenProps<RootStackParamList, 'ProductDetail'>;
+
+export function ProductDetailScreen({ route }: Props) {
+  const { id } = route.params;
+  const products = require('../data/products.json');
   const product = products.find((p: any) => p.id === id);
 
   if (!product) {
@@ -25,9 +28,7 @@ export default function ProductDetailScreen() {
         <Text style={styles.price}>{formattedPrice}</Text>
         <Text style={styles.description}>{product.description}</Text>
         <Text style={styles.stock}>
-          {product.stock > 0
-            ? `${product.stock} in stock`
-            : 'Out of stock'}
+          {product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}
         </Text>
       </View>
     </ScrollView>

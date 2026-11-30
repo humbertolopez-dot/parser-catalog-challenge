@@ -1,8 +1,12 @@
+import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { ActivityIndicator, FlatList, StyleSheet, Text, View } from 'react-native';
-import { ProductRow } from '../../components/ProductRow';
-import { useCatalog } from '../../hooks/useCatalog';
+import { ProductRow } from '../components/ProductRow';
+import { useCatalog } from '../hooks/useCatalog';
+import { RootStackParamList } from '../App';
 
-export default function CatalogScreen() {
+type Props = NativeStackScreenProps<RootStackParamList, 'Catalog'>;
+
+export function CatalogScreen({ navigation }: Props) {
   const { state } = useCatalog();
 
   const displayProducts = state.products
@@ -19,11 +23,15 @@ export default function CatalogScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.header}>Our Products</Text>
       <FlatList
         data={displayProducts}
         keyExtractor={(_, index) => index.toString()}
-        renderItem={({ item }) => <ProductRow product={item} />}
+        renderItem={({ item }) => (
+          <ProductRow
+            product={item}
+            onPress={() => navigation.navigate('ProductDetail', { id: item.id })}
+          />
+        )}
       />
     </View>
   );
@@ -38,13 +46,5 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-  },
-  header: {
-    fontSize: 22,
-    fontWeight: '700',
-    color: '#00539f',
-    paddingHorizontal: 16,
-    paddingTop: 20,
-    paddingBottom: 12,
   },
 });
