@@ -1,5 +1,5 @@
 import { NavigationContainer } from '@react-navigation/native';
-import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createStackNavigator } from '@react-navigation/stack';
 import { CatalogScreen } from './screens/CatalogScreen';
 import { ProductDetailScreen } from './screens/ProductDetailScreen';
 
@@ -8,7 +8,7 @@ export type RootStackParamList = {
   ProductDetail: { id: string };
 };
 
-const Stack = createNativeStackNavigator<RootStackParamList>();
+const Stack = createStackNavigator<RootStackParamList>();
 
 export default function App() {
   return (

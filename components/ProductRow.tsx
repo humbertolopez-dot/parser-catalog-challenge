@@ -40,10 +40,10 @@ export function ProductRow({ product, onPress }: Props) {
 
 const styles = StyleSheet.create({
   container: {
-    flexDirection: 'row',
+    flex: 1,
+    flexDirection: 'column',
     backgroundColor: '#fff',
-    marginHorizontal: 16,
-    marginVertical: 6,
+    margin: 6,
     borderRadius: 8,
     overflow: 'hidden',
     elevation: 1,
@@ -53,30 +53,28 @@ const styles = StyleSheet.create({
     shadowRadius: 2,
   },
   info: {
-    flex: 1,
-    padding: 12,
-    justifyContent: 'center',
+    padding: 10,
   },
   name: {
-    fontSize: 15,
+    fontSize: 13,
     fontWeight: '600',
     color: '#1a1a1a',
     marginBottom: 4,
   },
   category: {
-    fontSize: 11,
+    fontSize: 10,
     color: '#00539f',
     fontWeight: '700',
     letterSpacing: 0.5,
     marginBottom: 6,
   },
   price: {
-    fontSize: 17,
+    fontSize: 15,
     fontWeight: '700',
     color: '#c8102e',
   },
   lowStock: {
-    fontSize: 11,
+    fontSize: 10,
     color: '#e65c00',
     marginTop: 4,
     fontWeight: '600',
