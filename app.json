@@ -2,6 +2,7 @@
   "expo": {
     "name": "Parser Code Challenge",
     "slug": "parser-code-challenge",
+    "scheme": "parsercatalog",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -16,7 +17,12 @@
       "package": "com.parser.codechallenge"
     },
     "web": {
-      "bundler": "metro"
-    }
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
   }
 }

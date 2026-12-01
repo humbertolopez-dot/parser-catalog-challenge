@@ -1,13 +1,39 @@
-import { StackScreenProps } from '@react-navigation/stack';
-import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { RootStackParamList } from '../App';
+import { useLocalSearchParams } from 'expo-router';
+import { useEffect, useState } from 'react';
+import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-type Props = StackScreenProps<RootStackParamList, 'ProductDetail'>;
+export default function ProductDetailScreen() {
+  const { id } = useLocalSearchParams();
+  const [product, setProduct] = useState<any>(null);
+  const [loading, setLoading] = useState(true);
 
-export function ProductDetailScreen({ route }: Props) {
-  const { id } = route.params;
-  const products = require('../data/products.json');
-  const product = products.find((p: any) => p.id === id);
+  useEffect(() => {
+    fetch(`https://dummyjson.com/products/${id}`)
+      .then((res) => res.json())
+      .then((data) => {
+        setProduct({
+          id: String(data.id),
+          name: data.title,
+          description: data.description,
+          price: data.price,
+          stock: data.stock,
+          category: data.category,
+          imageUrl: data.thumbnail,
+        });
+        setLoading(false);
+      })
+      .catch(() => {
+        setLoading(false);
+      });
+  }, [id]);
+
+  if (loading) {
+    return (
+      <View style={styles.centered}>
+        <ActivityIndicator size="large" color="#00539f" />
+      </View>
+    );
+  }
 
   if (!product) {
     return (

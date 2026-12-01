@@ -4,8 +4,8 @@
 
 This is a prototype catalog app another team handed off. It has two screens:
 
-- **Catalog** — a list of products loaded from a local JSON file
-- **Product Detail** — tapping a product shows more information
+- **Catalog** - a list of products loaded from an API
+- **Product Detail** - tapping a product shows more information
 
 The app runs with:
 
@@ -34,10 +34,11 @@ We'd like you to extend the app with two features:
 
 ## A few things to know
 
-- The design is intentionally open — there is no mockup
+- The design is intentionally open - there is no mockup
 - Some requirements are deliberately vague. Ask us if the answer would change your approach
 - We're as interested in **how you think and what you notice** as in what you ship
-- Narrate as you go — think out loud
+- Narrate as you go - think out loud
+- The catalog shows an initial batch of products - there are more to load. Consider the experience while that happens.
 
 ---
 
@@ -47,6 +48,8 @@ We'd like you to extend the app with two features:
 - Expo Router (file-based routing)
 - TypeScript
 - React Native
-- No network — all data is in `data/products.json`
+- Product data comes from a public API (no API key needed)
+
+Think about how you'd organize the navigation before you start coding — there's no right answer, but we're curious how you'd structure it.
 
 Good luck. Take a few minutes to read the code before you start.
